@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Üç Dosyam Gövdeyi İstiyor, Üçü de Boş Dize Alıyor](https://mustafaerbay.com.tr/blog/career/uc-dosyam-govdeyi-istiyor-ucu-de-bos-dize-aliyor/)** <sub>— Nov 29, 2026</sub>
+- **[İki Ay Önce Yazdığım Pil Formülünü Makinem Çürüttü](https://mustafaerbay.com.tr/blog/life/iki-ay-once-yazdigim-pil-formulunu-makinem-curuttu/)** <sub>— Nov 29, 2026</sub>
 - **[Elimdeki Bilet Karşı Taraftaki Anahtar Kadar Geçerli](https://mustafaerbay.com.tr/blog/technology/elimdeki-bilet-karsi-taraftaki-anahtar-kadar-gecerli/)** <sub>— Nov 28, 2026</sub>
 - **[Git&#39;in Çakışma Belleği Dosya Adını Tutmuyor](https://mustafaerbay.com.tr/blog/tutorials/gitin-cakisma-bellegi-dosya-adini-tutmuyor/)** <sub>— Nov 28, 2026</sub>
-- **[Türkçe Karakterleri Yazmadım, Denetleyicim Kelime Kelime Kızdı](https://mustafaerbay.com.tr/blog/life/turkce-karakterleri-yazmadim-denetleyicim-kelime-kelime-kizdi/)** <sub>— Nov 28, 2026</sub>
-- **[Yapay Zekâ Etiketini Silen Yama İmzaya Dokunmadı](https://mustafaerbay.com.tr/blog/career/yapay-zeka-etiketini-silen-yama-imzaya-dokunmadi/)** <sub>— Nov 27, 2026</sub>
-- **[Buffer&#39;ımın Altındaki Baytlar Benim Değil](https://mustafaerbay.com.tr/blog/technology/bufferimin-altindaki-baytlar-benim-degil/)** <sub>— Nov 26, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Türkçe Karakterleri Yazmadım, Denetleyicim Kelime Kelime Kızdı](https://mustafaerbay.com.tr/blog/life/turkce-karakterleri-yazmadim-denetleyicim-kelime-kelime-kizdi/)** <sub>— Nov 28, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
