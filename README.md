@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[8 KiB&#39;lık Tamponuma Harfe Göre 8.192 ya da 13.107 Bayt Sığıyor](https://mustafaerbay.com.tr/blog/technology/8-kiblik-tamponuma-harfe-gore-8192-ya-da-13107-bayt-sigiyor/)** <sub>— Nov 30, 2026</sub>
+- **[Arşivdeki Çalıştırma Bitini zipfile Diske Yazmıyor](https://mustafaerbay.com.tr/blog/tutorials/arsivdeki-calistirma-bitini-zipfile-diske-yazmiyor/)** <sub>— Nov 30, 2026</sub>
+- **[Node 22&#39;yi Seçtiğimde O Zaten Bakım Fazındaydı](https://mustafaerbay.com.tr/blog/career/node-22-yi-sectigimde-o-zaten-bakim-fazindaydi/)** <sub>— Nov 30, 2026</sub>
 - **[Üç Dosyam Gövdeyi İstiyor, Üçü de Boş Dize Alıyor](https://mustafaerbay.com.tr/blog/career/uc-dosyam-govdeyi-istiyor-ucu-de-bos-dize-aliyor/)** <sub>— Nov 29, 2026</sub>
-- **[İki Ay Önce Yazdığım Pil Formülünü Makinem Çürüttü](https://mustafaerbay.com.tr/blog/life/iki-ay-once-yazdigim-pil-formulunu-makinem-curuttu/)** <sub>— Nov 29, 2026</sub>
-- **[Elimdeki Bilet Karşı Taraftaki Anahtar Kadar Geçerli](https://mustafaerbay.com.tr/blog/technology/elimdeki-bilet-karsi-taraftaki-anahtar-kadar-gecerli/)** <sub>— Nov 28, 2026</sub>
-- **[Git&#39;in Çakışma Belleği Dosya Adını Tutmuyor](https://mustafaerbay.com.tr/blog/tutorials/gitin-cakisma-bellegi-dosya-adini-tutmuyor/)** <sub>— Nov 28, 2026</sub>
-- **[Türkçe Karakterleri Yazmadım, Denetleyicim Kelime Kelime Kızdı](https://mustafaerbay.com.tr/blog/life/turkce-karakterleri-yazmadim-denetleyicim-kelime-kelime-kizdi/)** <sub>— Nov 28, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[İki Ay Önce Yazdığım Pil Formülünü Makinem Çürüttü](https://mustafaerbay.com.tr/blog/life/iki-ay-once-yazdigim-pil-formulunu-makinem-curuttu/)** <sub>— Nov 29, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
