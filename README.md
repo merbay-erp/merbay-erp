@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Hareketi Azaltma İsteği Chrome&#39;un Kaydırmasına Ulaşmadı](https://mustafaerbay.com.tr/blog/technology/hareketi-azaltma-istegi-chromeun-kaydirmasina-ulasmadi/)** <sub>— Dec 2, 2026</sub>
+- **[İndeksim Dün Otuz Bin Kayıt Aldı Bugün Otuz Üç](https://mustafaerbay.com.tr/blog/life/indeksim-dun-otuz-bin-kayit-aldi-bugun-otuz-uc/)** <sub>— Dec 2, 2026</sub>
 - **[8 KiB&#39;lık Tamponuma Harfe Göre 8.192 ya da 13.107 Bayt Sığıyor](https://mustafaerbay.com.tr/blog/technology/8-kiblik-tamponuma-harfe-gore-8192-ya-da-13107-bayt-sigiyor/)** <sub>— Nov 30, 2026</sub>
 - **[Arşivdeki Çalıştırma Bitini zipfile Diske Yazmıyor](https://mustafaerbay.com.tr/blog/tutorials/arsivdeki-calistirma-bitini-zipfile-diske-yazmiyor/)** <sub>— Nov 30, 2026</sub>
-- **[Node 22&#39;yi Seçtiğimde O Zaten Bakım Fazındaydı](https://mustafaerbay.com.tr/blog/career/node-22-yi-sectigimde-o-zaten-bakim-fazindaydi/)** <sub>— Nov 30, 2026</sub>
-- **[Üç Dosyam Gövdeyi İstiyor, Üçü de Boş Dize Alıyor](https://mustafaerbay.com.tr/blog/career/uc-dosyam-govdeyi-istiyor-ucu-de-bos-dize-aliyor/)** <sub>— Nov 29, 2026</sub>
-- **[İki Ay Önce Yazdığım Pil Formülünü Makinem Çürüttü](https://mustafaerbay.com.tr/blog/life/iki-ay-once-yazdigim-pil-formulunu-makinem-curuttu/)** <sub>— Nov 29, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Node 22&#39;yi Seçtiğimde O Zaten Bakım Fazındaydı](https://mustafaerbay.com.tr/blog/career/node-22-yi-sectigimde-o-zaten-bakim-fazindaydi/)** <sub>— Nov 30, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
