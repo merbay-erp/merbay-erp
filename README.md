@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[rsync&#39;in -E Bayrağı Taşıyıcıyı Yalnız Adından Tanıyor](https://mustafaerbay.com.tr/blog/tutorials/rsyncin-e-bayragi-tasiyiciyi-yalniz-adindan-taniyor/)** <sub>— Dec 4, 2026</sub>
 - **[Hareketi Azaltma İsteği Chrome&#39;un Kaydırmasına Ulaşmadı](https://mustafaerbay.com.tr/blog/technology/hareketi-azaltma-istegi-chromeun-kaydirmasina-ulasmadi/)** <sub>— Dec 2, 2026</sub>
 - **[İndeksim Dün Otuz Bin Kayıt Aldı Bugün Otuz Üç](https://mustafaerbay.com.tr/blog/life/indeksim-dun-otuz-bin-kayit-aldi-bugun-otuz-uc/)** <sub>— Dec 2, 2026</sub>
 - **[df&#39;in Used Sütunu getattrlist&#39;ten Geliyor](https://mustafaerbay.com.tr/blog/tutorials/dfin-used-sutunu-getattrlistten-geliyor/)** <sub>— Dec 2, 2026</sub>
-- **[Beslemeyi Zaman Değil Alfabe Kesiyor, Astro Sonda Kalıyor](https://mustafaerbay.com.tr/blog/career/beslemeyi-zaman-degil-alfabe-kesiyor-astro-sonda-kaliyor/)** <sub>— Dec 2, 2026</sub>
-- **[8 KiB&#39;lık Tamponuma Harfe Göre 8.192 ya da 13.107 Bayt Sığıyor](https://mustafaerbay.com.tr/blog/technology/8-kiblik-tamponuma-harfe-gore-8192-ya-da-13107-bayt-sigiyor/)** <sub>— Nov 30, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Beslemeyi Zaman Değil Alfabe Kesiyor, Astro Sonda Kalıyor](https://mustafaerbay.com.tr/blog/career/beslemeyi-zaman-degil-alfabe-kesiyor-astro-sonda-kaliyor/)** <sub>— Dec 2, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
