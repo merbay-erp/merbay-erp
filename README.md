@@ -104,9 +104,9 @@
 <!-- BLOG-POST-LIST:START -->
 - **[Kod Taramam Astro Dosyalarımı Hiç Açmamış](https://mustafaerbay.com.tr/blog/career/kod-taramam-astro-dosyalarimi-hic-acmamis/)** <sub>— Dec 5, 2026</sub>
 - **[macOS&#39;un Kurmadığı İndeksi Kurmaya Oturdum](https://mustafaerbay.com.tr/blog/life/macosun-kurmadigi-indeksi-kurmaya-oturdum/)** <sub>— Dec 5, 2026</sub>
+- **[Makinem Saat Kurallarını Ekim&#39;de Aldı, Node&#39;um 2025&#39;te Kaldı](https://mustafaerbay.com.tr/blog/life/makinem-saat-kurallarini-ekimde-aldi-nodeum-2025te-kaldi/)** <sub>— Dec 5, 2026</sub>
 - **[rsync&#39;in -E Bayrağı Taşıyıcıyı Yalnız Adından Tanıyor](https://mustafaerbay.com.tr/blog/tutorials/rsyncin-e-bayragi-tasiyiciyi-yalniz-adindan-taniyor/)** <sub>— Dec 4, 2026</sub>
-- **[Node Tiplerimi Boşlukla Siliyor, import Yolumu Düzeltmiyor](https://mustafaerbay.com.tr/blog/technology/node-tiplerimi-boslukla-siliyor-import-yolumu-duzeltmiyor/)** <sub>— Dec 4, 2026</sub>
-- **[Hareketi Azaltma İsteği Chrome&#39;un Kaydırmasına Ulaşmadı](https://mustafaerbay.com.tr/blog/technology/hareketi-azaltma-istegi-chromeun-kaydirmasina-ulasmadi/)** <sub>— Dec 2, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Node Tiplerimi Boşlukla Siliyor, import Yolumu Düzeltmiyor](https://mustafaerbay.com.tr/blog/technology/node-tiplerimi-boslukla-siliyor-import-yolumu-duzeltmiyor/)** <sub>— Dec 4, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
