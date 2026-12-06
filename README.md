@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Sertifikamı 556.302.689 Numaralı Satırda Buldum, İndeks Tanımıyor](https://mustafaerbay.com.tr/blog/technology/sertifikami-556302689-numarali-satirda-buldum-indeks-tanimiyor/)** <sub>— Dec 6, 2026</sub>
+- **[Bozuk SQLite Veritabanından .recover ile Veri Kurtarma](https://mustafaerbay.com.tr/blog/tutorials/bozuk-sqlite-veritabanindan-recover-ile-veri-kurtarma/)** <sub>— Dec 6, 2026</sub>
 - **[Kod Taramam Astro Dosyalarımı Hiç Açmamış](https://mustafaerbay.com.tr/blog/career/kod-taramam-astro-dosyalarimi-hic-acmamis/)** <sub>— Dec 5, 2026</sub>
 - **[macOS&#39;un Kurmadığı İndeksi Kurmaya Oturdum](https://mustafaerbay.com.tr/blog/life/macosun-kurmadigi-indeksi-kurmaya-oturdum/)** <sub>— Dec 5, 2026</sub>
-- **[Makinem Saat Kurallarını Ekim&#39;de Aldı, Node&#39;um 2025&#39;te Kaldı](https://mustafaerbay.com.tr/blog/life/makinem-saat-kurallarini-ekimde-aldi-nodeum-2025te-kaldi/)** <sub>— Dec 5, 2026</sub>
-- **[rsync&#39;in -E Bayrağı Taşıyıcıyı Yalnız Adından Tanıyor](https://mustafaerbay.com.tr/blog/tutorials/rsyncin-e-bayragi-tasiyiciyi-yalniz-adindan-taniyor/)** <sub>— Dec 4, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Makinem Saat Kurallarını Ekim&#39;de Aldı, Node&#39;um 2025&#39;te Kaldı](https://mustafaerbay.com.tr/blog/life/makinem-saat-kurallarini-ekimde-aldi-nodeum-2025te-kaldi/)** <sub>— Dec 5, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
