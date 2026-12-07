@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Thunderbolt Portuna Takılı Diskim USB 2.0 Hattında Kaldı](https://mustafaerbay.com.tr/blog/life/thunderbolt-portuna-takili-diskim-usb-2-0-hattinda-kaldi/)** <sub>— Dec 7, 2026</sub>
+- **[Olmayan Dosyayı Gösterince İmzam Daha Geçerli Göründü](https://mustafaerbay.com.tr/blog/career/olmayan-dosyayi-gosterince-imzam-daha-gecerli-gorundu/)** <sub>— Dec 7, 2026</sub>
+- **[Diski Kıstım, Fren Ancak Rakip Çıkınca Tuttu](https://mustafaerbay.com.tr/blog/technology/diski-kistim-fren-ancak-rakip-cikinca-tuttu/)** <sub>— Dec 7, 2026</sub>
 - **[Sertifikamı 556.302.689 Numaralı Satırda Buldum, İndeks Tanımıyor](https://mustafaerbay.com.tr/blog/technology/sertifikami-556302689-numarali-satirda-buldum-indeks-tanimiyor/)** <sub>— Dec 6, 2026</sub>
-- **[Bozuk SQLite Veritabanından .recover ile Veri Kurtarma](https://mustafaerbay.com.tr/blog/tutorials/bozuk-sqlite-veritabanindan-recover-ile-veri-kurtarma/)** <sub>— Dec 6, 2026</sub>
-- **[Kod Taramam Astro Dosyalarımı Hiç Açmamış](https://mustafaerbay.com.tr/blog/career/kod-taramam-astro-dosyalarimi-hic-acmamis/)** <sub>— Dec 5, 2026</sub>
-- **[macOS&#39;un Kurmadığı İndeksi Kurmaya Oturdum](https://mustafaerbay.com.tr/blog/life/macosun-kurmadigi-indeksi-kurmaya-oturdum/)** <sub>— Dec 5, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Bozuk SQLite Veritabanından .recover ile Veri Kurtarma](https://mustafaerbay.com.tr/blog/tutorials/bozuk-sqlite-veritabanindan-recover-ile-veri-kurtarma/)** <sub>— Dec 6, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
