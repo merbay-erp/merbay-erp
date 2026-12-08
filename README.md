@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Kütüphane Yolunu Kabuğa Verdim, dyld Onu Yolda Sildi](https://mustafaerbay.com.tr/blog/tutorials/kutuphane-yolunu-kabuga-verdim-dyld-onu-yolda-sildi/)** <sub>— Dec 8, 2026</sub>
 - **[Thunderbolt Portuna Takılı Diskim USB 2.0 Hattında Kaldı](https://mustafaerbay.com.tr/blog/life/thunderbolt-portuna-takili-diskim-usb-2-0-hattinda-kaldi/)** <sub>— Dec 7, 2026</sub>
 - **[Olmayan Dosyayı Gösterince İmzam Daha Geçerli Göründü](https://mustafaerbay.com.tr/blog/career/olmayan-dosyayi-gosterince-imzam-daha-gecerli-gorundu/)** <sub>— Dec 7, 2026</sub>
 - **[Diski Kıstım, Fren Ancak Rakip Çıkınca Tuttu](https://mustafaerbay.com.tr/blog/technology/diski-kistim-fren-ancak-rakip-cikinca-tuttu/)** <sub>— Dec 7, 2026</sub>
-- **[Sertifikamı 556.302.689 Numaralı Satırda Buldum, İndeks Tanımıyor](https://mustafaerbay.com.tr/blog/technology/sertifikami-556302689-numarali-satirda-buldum-indeks-tanimiyor/)** <sub>— Dec 6, 2026</sub>
-- **[Bozuk SQLite Veritabanından .recover ile Veri Kurtarma](https://mustafaerbay.com.tr/blog/tutorials/bozuk-sqlite-veritabanindan-recover-ile-veri-kurtarma/)** <sub>— Dec 6, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Sertifikamı 556.302.689 Numaralı Satırda Buldum, İndeks Tanımıyor](https://mustafaerbay.com.tr/blog/technology/sertifikami-556302689-numarali-satirda-buldum-indeks-tanimiyor/)** <sub>— Dec 6, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
