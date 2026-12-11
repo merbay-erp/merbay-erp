@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Soketi Açık Bıraktım, Anahtarsız Bir İstemci Girdi](https://mustafaerbay.com.tr/blog/tutorials/soketi-acik-biraktim-anahtarsiz-bir-istemci-girdi/)** <sub>— Dec 10, 2026</sub>
+- **[Makinem Emojide Bir Sürüm Geride, Harflerde Beş Yıl](https://mustafaerbay.com.tr/blog/life/makinem-emojide-bir-surum-geride-harflerde-bes-yil/)** <sub>— Dec 10, 2026</sub>
 - **[Git, Depomu Tek Klasöre Bakıp Temiz Sandı](https://mustafaerbay.com.tr/blog/technology/git-depomu-tek-klasore-bakip-temiz-sandi/)** <sub>— Dec 9, 2026</sub>
 - **[Kütüphane Yolunu Kabuğa Verdim, dyld Onu Yolda Sildi](https://mustafaerbay.com.tr/blog/tutorials/kutuphane-yolunu-kabuga-verdim-dyld-onu-yolda-sildi/)** <sub>— Dec 8, 2026</sub>
-- **[Sildiğim Satırı Listeleyemediğim Klasörden Okudum](https://mustafaerbay.com.tr/blog/life/sildigim-satiri-listeleyemedigim-klasorden-okudum/)** <sub>— Dec 8, 2026</sub>
-- **[Dağıttığım Kodun Telif Satırını Yayına Koymadım](https://mustafaerbay.com.tr/blog/career/dagittigim-kodun-telif-satirini-yayina-koymadim/)** <sub>— Dec 8, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Sildiğim Satırı Listeleyemediğim Klasörden Okudum](https://mustafaerbay.com.tr/blog/life/sildigim-satiri-listeleyemedigim-klasorden-okudum/)** <sub>— Dec 8, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
