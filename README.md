@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Harici Ekranım Adını Verdi, Dizüstü Ekranım Numarasını](https://mustafaerbay.com.tr/blog/life/harici-ekranim-adini-verdi-dizustu-ekranim-numarasini/)** <sub>— Dec 12, 2026</sub>
 - **[Bölgemi İmzalattım, İmzamı Tanıyan Yok](https://mustafaerbay.com.tr/blog/career/bolgemi-imzalattim-imzami-taniyan-yok/)** <sub>— Dec 11, 2026</sub>
 - **[Dalı İlerlettim, Harfi Farklı İkizi de Onunla İlerledi](https://mustafaerbay.com.tr/blog/technology/dali-ilerlettim-harfi-farkli-ikizi-de-onunla-ilerledi/)** <sub>— Dec 11, 2026</sub>
 - **[Plist İçindeki Plist: Terminal Renklerini Okumak ve Yazmak](https://mustafaerbay.com.tr/blog/tutorials/plist-icindeki-plist-terminal-renklerini-okumak-ve-yazmak/)** <sub>— Dec 11, 2026</sub>
-- **[Soketi Açık Bıraktım, Anahtarsız Bir İstemci Girdi](https://mustafaerbay.com.tr/blog/tutorials/soketi-acik-biraktim-anahtarsiz-bir-istemci-girdi/)** <sub>— Dec 10, 2026</sub>
-- **[Makinem Emojide Bir Sürüm Geride, Harflerde Beş Yıl](https://mustafaerbay.com.tr/blog/life/makinem-emojide-bir-surum-geride-harflerde-bes-yil/)** <sub>— Dec 10, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Soketi Açık Bıraktım, Anahtarsız Bir İstemci Girdi](https://mustafaerbay.com.tr/blog/tutorials/soketi-acik-biraktim-anahtarsiz-bir-istemci-girdi/)** <sub>— Dec 10, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
