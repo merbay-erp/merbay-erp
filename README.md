@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Dosyalarımın İzinleri Mod Bitlerinde Bitmiyor](https://mustafaerbay.com.tr/blog/tutorials/dosyalarimin-izinleri-mod-bitlerinde-bitmiyor/)** <sub>— Dec 13, 2026</sub>
+- **[Üretim Ağacıma Üç Yüz Hesap Yazabiliyor](https://mustafaerbay.com.tr/blog/career/uretim-agacima-uc-yuz-hesap-yazabiliyor/)** <sub>— Dec 13, 2026</sub>
+- **[Bayrak Vermemek de Bir Bayrak: macOS&#39;ta Kaybolan AAAA Kayıtları](https://mustafaerbay.com.tr/blog/technology/bayrak-vermemek-de-bir-bayrak-macosta-kaybolan-aaaa-kayitlari/)** <sub>— Dec 13, 2026</sub>
 - **[Harici Ekranım Adını Verdi, Dizüstü Ekranım Numarasını](https://mustafaerbay.com.tr/blog/life/harici-ekranim-adini-verdi-dizustu-ekranim-numarasini/)** <sub>— Dec 12, 2026</sub>
-- **[Uyku Sayan Saat, Saymayan Saat ve Aradaki 106 Saat](https://mustafaerbay.com.tr/blog/technology/uyku-sayan-saat-saymayan-saat-ve-aradaki-106-saat/)** <sub>— Dec 12, 2026</sub>
-- **[Bölgemi İmzalattım, İmzamı Tanıyan Yok](https://mustafaerbay.com.tr/blog/career/bolgemi-imzalattim-imzami-taniyan-yok/)** <sub>— Dec 11, 2026</sub>
-- **[Dalı İlerlettim, Harfi Farklı İkizi de Onunla İlerledi](https://mustafaerbay.com.tr/blog/technology/dali-ilerlettim-harfi-farkli-ikizi-de-onunla-ilerledi/)** <sub>— Dec 11, 2026</sub>
-- **[Plist İçindeki Plist: Terminal Renklerini Okumak ve Yazmak](https://mustafaerbay.com.tr/blog/tutorials/plist-icindeki-plist-terminal-renklerini-okumak-ve-yazmak/)** <sub>— Dec 11, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Uyku Sayan Saat, Saymayan Saat ve Aradaki 106 Saat](https://mustafaerbay.com.tr/blog/technology/uyku-sayan-saat-saymayan-saat-ve-aradaki-106-saat/)** <sub>— Dec 12, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
