@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Tek Çağrıda Atomik Takas: renamex_np ve Yetenek Bitleri](https://mustafaerbay.com.tr/blog/tutorials/tek-cagrida-atomik-takas-renamex-np-ve-yetenek-bitleri/)** <sub>— Dec 15, 2026</sub>
+- **[Ekran Kilidimi Açan Kuralın İki Dalı Var, Biri Yetiyor](https://mustafaerbay.com.tr/blog/technology/ekran-kilidimi-acan-kuralin-iki-dali-var-biri-yetiyor/)** <sub>— Dec 15, 2026</sub>
 - **[Türkçe Hesap 44 Kısayolla Doğuyor, İngilizcesi 15&#39;le](https://mustafaerbay.com.tr/blog/life/turkce-hesap-44-kisayolla-doguyor-ingilizcesi-15le/)** <sub>— Dec 14, 2026</sub>
 - **[Dosyalarımın İzinleri Mod Bitlerinde Bitmiyor](https://mustafaerbay.com.tr/blog/tutorials/dosyalarimin-izinleri-mod-bitlerinde-bitmiyor/)** <sub>— Dec 13, 2026</sub>
-- **[Üretim Ağacıma Üç Yüz Hesap Yazabiliyor](https://mustafaerbay.com.tr/blog/career/uretim-agacima-uc-yuz-hesap-yazabiliyor/)** <sub>— Dec 13, 2026</sub>
-- **[Bayrak Vermemek de Bir Bayrak: macOS&#39;ta Kaybolan AAAA Kayıtları](https://mustafaerbay.com.tr/blog/technology/bayrak-vermemek-de-bir-bayrak-macosta-kaybolan-aaaa-kayitlari/)** <sub>— Dec 13, 2026</sub>
-- **[Harici Ekranım Adını Verdi, Dizüstü Ekranım Numarasını](https://mustafaerbay.com.tr/blog/life/harici-ekranim-adini-verdi-dizustu-ekranim-numarasini/)** <sub>— Dec 12, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Üretim Ağacıma Üç Yüz Hesap Yazabiliyor](https://mustafaerbay.com.tr/blog/career/uretim-agacima-uc-yuz-hesap-yazabiliyor/)** <sub>— Dec 13, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
