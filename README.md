@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[man passwd Yanlış Programın Kılavuzunu Açıyor](https://mustafaerbay.com.tr/blog/life/man-passwd-yanlis-programin-kilavuzunu-aciyor/)** <sub>— Dec 16, 2026</sub>
+- **[İki Kilit Ailesi Mac&#39;te Çakıştı, Sunucumda Çakışmadı](https://mustafaerbay.com.tr/blog/tutorials/iki-kilit-ailesi-macte-cakisti-sunucumda-cakismadi/)** <sub>— Dec 16, 2026</sub>
+- **[Lisans Tablosunda Hayır Diye Bir Hücre Yok](https://mustafaerbay.com.tr/blog/career/lisans-tablosunda-hayir-diye-bir-hucre-yok/)** <sub>— Dec 16, 2026</sub>
 - **[Tek Çağrıda Atomik Takas: renamex_np ve Yetenek Bitleri](https://mustafaerbay.com.tr/blog/tutorials/tek-cagrida-atomik-takas-renamex-np-ve-yetenek-bitleri/)** <sub>— Dec 15, 2026</sub>
-- **[Ekran Kilidimi Açan Kuralın İki Dalı Var, Biri Yetiyor](https://mustafaerbay.com.tr/blog/technology/ekran-kilidimi-acan-kuralin-iki-dali-var-biri-yetiyor/)** <sub>— Dec 15, 2026</sub>
-- **[Türkçe Hesap 44 Kısayolla Doğuyor, İngilizcesi 15&#39;le](https://mustafaerbay.com.tr/blog/life/turkce-hesap-44-kisayolla-doguyor-ingilizcesi-15le/)** <sub>— Dec 14, 2026</sub>
-- **[Dosyalarımın İzinleri Mod Bitlerinde Bitmiyor](https://mustafaerbay.com.tr/blog/tutorials/dosyalarimin-izinleri-mod-bitlerinde-bitmiyor/)** <sub>— Dec 13, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Ekran Kilidimi Açan Kuralın İki Dalı Var, Biri Yetiyor](https://mustafaerbay.com.tr/blog/technology/ekran-kilidimi-acan-kuralin-iki-dali-var-biri-yetiyor/)** <sub>— Dec 15, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
