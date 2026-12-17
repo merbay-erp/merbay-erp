@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Adımı Gizleyen Anahtar Adıma Değil, Ortak Havuza Ait](https://mustafaerbay.com.tr/blog/technology/adimi-gizleyen-anahtar-adima-degil-ortak-havuza-ait/)** <sub>— Dec 17, 2026</sub>
+- **[Modülümün Bakımcısı, Soruyu Ne Kadar Dar Sorduğuma Bağlı](https://mustafaerbay.com.tr/blog/career/modulumun-bakimcisi-soruyu-ne-kadar-dar-sorduguma-bagli/)** <sub>— Dec 17, 2026</sub>
+- **[Ctrl-T&#39;ye Cevap Vermeyen İşin İlerlemesini Çekirdekten Okudum](https://mustafaerbay.com.tr/blog/tutorials/ctrl-t-ye-cevap-vermeyen-isin-ilerlemesini-cekirdekten-okudum/)** <sub>— Dec 17, 2026</sub>
 - **[man passwd Yanlış Programın Kılavuzunu Açıyor](https://mustafaerbay.com.tr/blog/life/man-passwd-yanlis-programin-kilavuzunu-aciyor/)** <sub>— Dec 16, 2026</sub>
-- **[İki Kilit Ailesi Mac&#39;te Çakıştı, Sunucumda Çakışmadı](https://mustafaerbay.com.tr/blog/tutorials/iki-kilit-ailesi-macte-cakisti-sunucumda-cakismadi/)** <sub>— Dec 16, 2026</sub>
-- **[Lisans Tablosunda Hayır Diye Bir Hücre Yok](https://mustafaerbay.com.tr/blog/career/lisans-tablosunda-hayir-diye-bir-hucre-yok/)** <sub>— Dec 16, 2026</sub>
-- **[Tek Çağrıda Atomik Takas: renamex_np ve Yetenek Bitleri](https://mustafaerbay.com.tr/blog/tutorials/tek-cagrida-atomik-takas-renamex-np-ve-yetenek-bitleri/)** <sub>— Dec 15, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[İki Kilit Ailesi Mac&#39;te Çakıştı, Sunucumda Çakışmadı](https://mustafaerbay.com.tr/blog/tutorials/iki-kilit-ailesi-macte-cakisti-sunucumda-cakismadi/)** <sub>— Dec 16, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
