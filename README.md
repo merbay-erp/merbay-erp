@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Giriş Geçmişimi Emekliye Ayrılmış Bir Kayıt Deposu Saklıyor](https://mustafaerbay.com.tr/blog/life/giris-gecmisimi-emekliye-ayrilmis-bir-kayit-deposu-sakliyor/)** <sub>— Dec 18, 2026</sub>
+- **[İptal Listemdeki Dokuz Gün, On Günlük Tavanın Bir Gün Altında](https://mustafaerbay.com.tr/blog/technology/iptal-listemdeki-dokuz-gun-on-gunluk-tavanin-bir-gun-altinda/)** <sub>— Dec 18, 2026</sub>
+- **[Beş Parolamdan Yalnız Birini Başka Bir Program Sormadan Okudu](https://mustafaerbay.com.tr/blog/tutorials/bes-parolamdan-yalniz-birini-baska-bir-program-sormadan-okudu/)** <sub>— Dec 18, 2026</sub>
 - **[Adımı Gizleyen Anahtar Adıma Değil, Ortak Havuza Ait](https://mustafaerbay.com.tr/blog/technology/adimi-gizleyen-anahtar-adima-degil-ortak-havuza-ait/)** <sub>— Dec 17, 2026</sub>
-- **[Modülümün Bakımcısı, Soruyu Ne Kadar Dar Sorduğuma Bağlı](https://mustafaerbay.com.tr/blog/career/modulumun-bakimcisi-soruyu-ne-kadar-dar-sorduguma-bagli/)** <sub>— Dec 17, 2026</sub>
-- **[Ctrl-T&#39;ye Cevap Vermeyen İşin İlerlemesini Çekirdekten Okudum](https://mustafaerbay.com.tr/blog/tutorials/ctrl-t-ye-cevap-vermeyen-isin-ilerlemesini-cekirdekten-okudum/)** <sub>— Dec 17, 2026</sub>
-- **[man passwd Yanlış Programın Kılavuzunu Açıyor](https://mustafaerbay.com.tr/blog/life/man-passwd-yanlis-programin-kilavuzunu-aciyor/)** <sub>— Dec 16, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Modülümün Bakımcısı, Soruyu Ne Kadar Dar Sorduğuma Bağlı](https://mustafaerbay.com.tr/blog/career/modulumun-bakimcisi-soruyu-ne-kadar-dar-sorduguma-bagli/)** <sub>— Dec 17, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
