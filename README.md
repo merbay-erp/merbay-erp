@@ -104,9 +104,9 @@
 <!-- BLOG-POST-LIST:START -->
 - **[stty sane Bayraklarla Yetiniyor, Özel Karakterleri Bana Bırakıyor](https://mustafaerbay.com.tr/blog/tutorials/stty-sane-bayraklarla-yetiniyor-ozel-karakterleri-bana-birakiyor/)** <sub>— Dec 20, 2026</sub>
 - **[nginx 2026&#39;da 43 Açık Duyurdu, 21&#39;i On Yıldan Eskiydi](https://mustafaerbay.com.tr/blog/career/nginx-2026-da-43-acik-duyurdu-21-i-on-yildan-eskiydi/)** <sub>— Dec 20, 2026</sub>
+- **[Menüde Görünmenin Şartı Boş Bir Sözlük, 33 Serviste Yok](https://mustafaerbay.com.tr/blog/life/menude-gorunmenin-sarti-bos-bir-sozluk-33-serviste-yok/)** <sub>— Dec 20, 2026</sub>
 - **[Liderliğe Bir Kişi Aday Oldu, LLM Sorusunda 425 Kişi Oy Kullandı](https://mustafaerbay.com.tr/blog/career/liderlige-bir-kisi-aday-oldu-llm-sorusunda-425-kisi-oy-kullandi/)** <sub>— Dec 19, 2026</sub>
-- **[Beş Uygulamam Aynı Güncelleyiciyi Beş Ayrı Sürümde Taşıyor](https://mustafaerbay.com.tr/blog/life/bes-uygulamam-ayni-guncelleyiciyi-bes-ayri-surumde-tasiyor/)** <sub>— Dec 19, 2026</sub>
-- **[Saat Dilimi Tablom 2016&#39;da Bitiyor, Gerisini Dokuz Bayt Taşıyor](https://mustafaerbay.com.tr/blog/technology/saat-dilimi-tablom-2016da-bitiyor-gerisini-dokuz-bayt-tasiyor/)** <sub>— Dec 19, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Beş Uygulamam Aynı Güncelleyiciyi Beş Ayrı Sürümde Taşıyor](https://mustafaerbay.com.tr/blog/life/bes-uygulamam-ayni-guncelleyiciyi-bes-ayri-surumde-tasiyor/)** <sub>— Dec 19, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
