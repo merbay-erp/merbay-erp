@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[stty sane Bayraklarla Yetiniyor, Özel Karakterleri Bana Bırakıyor](https://mustafaerbay.com.tr/blog/tutorials/stty-sane-bayraklarla-yetiniyor-ozel-karakterleri-bana-birakiyor/)** <sub>— Dec 20, 2026</sub>
 - **[Liderliğe Bir Kişi Aday Oldu, LLM Sorusunda 425 Kişi Oy Kullandı](https://mustafaerbay.com.tr/blog/career/liderlige-bir-kisi-aday-oldu-llm-sorusunda-425-kisi-oy-kullandi/)** <sub>— Dec 19, 2026</sub>
 - **[Beş Uygulamam Aynı Güncelleyiciyi Beş Ayrı Sürümde Taşıyor](https://mustafaerbay.com.tr/blog/life/bes-uygulamam-ayni-guncelleyiciyi-bes-ayri-surumde-tasiyor/)** <sub>— Dec 19, 2026</sub>
 - **[Saat Dilimi Tablom 2016&#39;da Bitiyor, Gerisini Dokuz Bayt Taşıyor](https://mustafaerbay.com.tr/blog/technology/saat-dilimi-tablom-2016da-bitiyor-gerisini-dokuz-bayt-tasiyor/)** <sub>— Dec 19, 2026</sub>
-- **[Giriş Geçmişimi Emekliye Ayrılmış Bir Kayıt Deposu Saklıyor](https://mustafaerbay.com.tr/blog/life/giris-gecmisimi-emekliye-ayrilmis-bir-kayit-deposu-sakliyor/)** <sub>— Dec 18, 2026</sub>
-- **[İptal Listemdeki Dokuz Gün, On Günlük Tavanın Bir Gün Altında](https://mustafaerbay.com.tr/blog/technology/iptal-listemdeki-dokuz-gun-on-gunluk-tavanin-bir-gun-altinda/)** <sub>— Dec 18, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Giriş Geçmişimi Emekliye Ayrılmış Bir Kayıt Deposu Saklıyor](https://mustafaerbay.com.tr/blog/life/giris-gecmisimi-emekliye-ayrilmis-bir-kayit-deposu-sakliyor/)** <sub>— Dec 18, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
