@@ -104,9 +104,9 @@
 <!-- BLOG-POST-LIST:START -->
 - **[Portu Taşımayan Kaydım Yeni Anahtarları Öğrenmemi Engelledi](https://mustafaerbay.com.tr/blog/technology/portu-tasimayan-kaydim-yeni-anahtarlari-ogrenmemi-engelledi/)** <sub>— Dec 21, 2026</sub>
 - **[Mühürlü Sistem Birimimin 17 Dizini Yazılabilir Birimde](https://mustafaerbay.com.tr/blog/life/muhurlu-sistem-birimimin-17-dizini-yazilabilir-birimde/)** <sub>— Dec 21, 2026</sub>
+- **[Yama Denetimim Aday Sürümü Güncel Saydı](https://mustafaerbay.com.tr/blog/tutorials/yama-denetimim-aday-surumu-guncel-saydi/)** <sub>— Dec 21, 2026</sub>
 - **[stty sane Bayraklarla Yetiniyor, Özel Karakterleri Bana Bırakıyor](https://mustafaerbay.com.tr/blog/tutorials/stty-sane-bayraklarla-yetiniyor-ozel-karakterleri-bana-birakiyor/)** <sub>— Dec 20, 2026</sub>
-- **[nginx 2026&#39;da 43 Açık Duyurdu, 21&#39;i On Yıldan Eskiydi](https://mustafaerbay.com.tr/blog/career/nginx-2026-da-43-acik-duyurdu-21-i-on-yildan-eskiydi/)** <sub>— Dec 20, 2026</sub>
-- **[Menüde Görünmenin Şartı Boş Bir Sözlük, 33 Serviste Yok](https://mustafaerbay.com.tr/blog/life/menude-gorunmenin-sarti-bos-bir-sozluk-33-serviste-yok/)** <sub>— Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[nginx 2026&#39;da 43 Açık Duyurdu, 21&#39;i On Yıldan Eskiydi](https://mustafaerbay.com.tr/blog/career/nginx-2026-da-43-acik-duyurdu-21-i-on-yildan-eskiydi/)** <sub>— Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
