@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[kernel.org&#39;a 287 Varış, Oradan İki Kalkış](https://mustafaerbay.com.tr/blog/career/kernel-org-a-287-varis-oradan-iki-kalkis/)** <sub>— Dec 22, 2026</sub>
 - **[Portu Taşımayan Kaydım Yeni Anahtarları Öğrenmemi Engelledi](https://mustafaerbay.com.tr/blog/technology/portu-tasimayan-kaydim-yeni-anahtarlari-ogrenmemi-engelledi/)** <sub>— Dec 21, 2026</sub>
 - **[Mühürlü Sistem Birimimin 17 Dizini Yazılabilir Birimde](https://mustafaerbay.com.tr/blog/life/muhurlu-sistem-birimimin-17-dizini-yazilabilir-birimde/)** <sub>— Dec 21, 2026</sub>
 - **[Yama Denetimim Aday Sürümü Güncel Saydı](https://mustafaerbay.com.tr/blog/tutorials/yama-denetimim-aday-surumu-guncel-saydi/)** <sub>— Dec 21, 2026</sub>
-- **[stty sane Bayraklarla Yetiniyor, Özel Karakterleri Bana Bırakıyor](https://mustafaerbay.com.tr/blog/tutorials/stty-sane-bayraklarla-yetiniyor-ozel-karakterleri-bana-birakiyor/)** <sub>— Dec 20, 2026</sub>
-- **[nginx 2026&#39;da 43 Açık Duyurdu, 21&#39;i On Yıldan Eskiydi](https://mustafaerbay.com.tr/blog/career/nginx-2026-da-43-acik-duyurdu-21-i-on-yildan-eskiydi/)** <sub>— Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[stty sane Bayraklarla Yetiniyor, Özel Karakterleri Bana Bırakıyor](https://mustafaerbay.com.tr/blog/tutorials/stty-sane-bayraklarla-yetiniyor-ozel-karakterleri-bana-birakiyor/)** <sub>— Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
