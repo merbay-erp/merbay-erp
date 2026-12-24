@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Kuluçkada Kapanmak, Mezun Olmaktan İki Kat Uzun Sürüyor](https://mustafaerbay.com.tr/blog/career/kuluckada-kapanmak-mezun-olmaktan-iki-kat-uzun-suruyor/)** <sub>— Dec 24, 2026</sub>
 - **[Parolayı Silen Satırımı Derleyicim İkiliden Çıkardı](https://mustafaerbay.com.tr/blog/technology/parolayi-silen-satirimi-derleyicim-ikiliden-cikardi/)** <sub>— Dec 23, 2026</sub>
 - **[Sunucumun Kronometresini Tarayıcıya Bağladım, Tek Başlık Yetmedi](https://mustafaerbay.com.tr/blog/tutorials/sunucumun-kronometresini-tarayiciya-bagladim-tek-baslik-yetmedi/)** <sub>— Dec 23, 2026</sub>
 - **[Asgari macOS Şartı İki Kayıtta, 49 Paketin 22&#39;sinde Ayrı](https://mustafaerbay.com.tr/blog/life/asgari-macos-sarti-iki-kayitta-22-pakette-ayri/)** <sub>— Dec 23, 2026</sub>
-- **[kernel.org&#39;a 287 Varış, Oradan İki Kalkış](https://mustafaerbay.com.tr/blog/career/kernel-org-a-287-varis-oradan-iki-kalkis/)** <sub>— Dec 22, 2026</sub>
-- **[Portu Taşımayan Kaydım Yeni Anahtarları Öğrenmemi Engelledi](https://mustafaerbay.com.tr/blog/technology/portu-tasimayan-kaydim-yeni-anahtarlari-ogrenmemi-engelledi/)** <sub>— Dec 21, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[kernel.org&#39;a 287 Varış, Oradan İki Kalkış](https://mustafaerbay.com.tr/blog/career/kernel-org-a-287-varis-oradan-iki-kalkis/)** <sub>— Dec 22, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
