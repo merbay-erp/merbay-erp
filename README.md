@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Üç Yıldır Tutan Hafta Numaram 28 Aralık&#39;ta ISO&#39;dan Ayrılıyor](https://mustafaerbay.com.tr/blog/life/uc-yildir-tutan-hafta-numaram-28-aralikta-isodan-ayriliyor/)** <sub>— Dec 25, 2026</sub>
+- **[Dört Kişilik Nöbette Yılbaşı Altı Yıl Aynı Kişiye Düşüyor](https://mustafaerbay.com.tr/blog/career/dort-kisilik-nobette-yilbasi-alti-yil-ayni-kisiye-dusuyor/)** <sub>— Dec 25, 2026</sub>
+- **[Bir ES256 Jetonunun 32 Geçerli Yazılışı, Kara Listede Tek Satır](https://mustafaerbay.com.tr/blog/technology/bir-es256-jetonunun-32-gecerli-yazilisi-kara-listede-tek-satir/)** <sub>— Dec 25, 2026</sub>
 - **[Kuluçkada Kapanmak, Mezun Olmaktan İki Kat Uzun Sürüyor](https://mustafaerbay.com.tr/blog/career/kuluckada-kapanmak-mezun-olmaktan-iki-kat-uzun-suruyor/)** <sub>— Dec 24, 2026</sub>
-- **[Sayfayı Altıda Birine İndiren Sözlük Age Başlığına Takıldı](https://mustafaerbay.com.tr/blog/technology/sayfayi-altida-birine-indiren-sozluk-age-basligina-takildi/)** <sub>— Dec 24, 2026</sub>
-- **[Yol Filtresi Ekledim, bisect Başka Bir Commit&#39;i Suçladı](https://mustafaerbay.com.tr/blog/tutorials/yol-filtresi-ekledim-bisect-baska-bir-commiti-sucladi/)** <sub>— Dec 24, 2026</sub>
-- **[Parolayı Silen Satırımı Derleyicim İkiliden Çıkardı](https://mustafaerbay.com.tr/blog/technology/parolayi-silen-satirimi-derleyicim-ikiliden-cikardi/)** <sub>— Dec 23, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Sayfayı Altıda Birine İndiren Sözlük Age Başlığına Takıldı](https://mustafaerbay.com.tr/blog/technology/sayfayi-altida-birine-indiren-sozluk-age-basligina-takildi/)** <sub>— Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
