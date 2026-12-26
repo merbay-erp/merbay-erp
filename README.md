@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Yarım İnen Dosyama Sunucu 304 Dedi, curl 0 ile Çıktı](https://mustafaerbay.com.tr/blog/tutorials/yarim-inen-dosyama-sunucu-304-dedi-curl-0-ile-cikti/)** <sub>— Dec 26, 2026</sub>
+- **[Aynı Fotoğrafı Yüz Kez Kaydettim, Mac&#39;im Mor Kareler Ekledi](https://mustafaerbay.com.tr/blog/life/ayni-fotografi-yuz-kez-kaydettim-macim-mor-kareler-ekledi/)** <sub>— Dec 26, 2026</sub>
+- **[Otomatik İzin Yanıtı, Ekip Adresine Yazan Müşteriye Gitmiyor](https://mustafaerbay.com.tr/blog/career/otomatik-izin-yaniti-ekip-adresine-yazan-musteriye-gitmiyor/)** <sub>— Dec 26, 2026</sub>
 - **[Üç Yıldır Tutan Hafta Numaram 28 Aralık&#39;ta ISO&#39;dan Ayrılıyor](https://mustafaerbay.com.tr/blog/life/uc-yildir-tutan-hafta-numaram-28-aralikta-isodan-ayriliyor/)** <sub>— Dec 25, 2026</sub>
-- **[Dört Kişilik Nöbette Yılbaşı Altı Yıl Aynı Kişiye Düşüyor](https://mustafaerbay.com.tr/blog/career/dort-kisilik-nobette-yilbasi-alti-yil-ayni-kisiye-dusuyor/)** <sub>— Dec 25, 2026</sub>
-- **[Bir ES256 Jetonunun 32 Geçerli Yazılışı, Kara Listede Tek Satır](https://mustafaerbay.com.tr/blog/technology/bir-es256-jetonunun-32-gecerli-yazilisi-kara-listede-tek-satir/)** <sub>— Dec 25, 2026</sub>
-- **[Kuluçkada Kapanmak, Mezun Olmaktan İki Kat Uzun Sürüyor](https://mustafaerbay.com.tr/blog/career/kuluckada-kapanmak-mezun-olmaktan-iki-kat-uzun-suruyor/)** <sub>— Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Dört Kişilik Nöbette Yılbaşı Altı Yıl Aynı Kişiye Düşüyor](https://mustafaerbay.com.tr/blog/career/dort-kisilik-nobette-yilbasi-alti-yil-ayni-kisiye-dusuyor/)** <sub>— Dec 25, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
