@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Chrome, 3.000 Satırlık Gzip Arşivimin 389 Satırını Gösterdi](https://mustafaerbay.com.tr/blog/technology/chrome-3000-satirlik-gzip-arsivimin-389-satirini-gosterdi/)** <sub>— Dec 27, 2026</sub>
+- **[Proje Başına Altı Klasör İstedim, xargs Beşini Doğru Yere Açtı](https://mustafaerbay.com.tr/blog/tutorials/proje-basina-alti-klasor-istedim-xargs-besini-dogru-yere-acti/)** <sub>— Dec 27, 2026</sub>
+- **[Ayın 31&#39;ine Kurulan Hatırlatma Bazı Takvimlerde Şubatı Atlıyor](https://mustafaerbay.com.tr/blog/life/ayin-31ine-kurulan-hatirlatma-bazi-takvimlerde-subati-atliyor/)** <sub>— Dec 27, 2026</sub>
 - **[Yarım İnen Dosyama Sunucu 304 Dedi, curl 0 ile Çıktı](https://mustafaerbay.com.tr/blog/tutorials/yarim-inen-dosyama-sunucu-304-dedi-curl-0-ile-cikti/)** <sub>— Dec 26, 2026</sub>
-- **[Aynı Fotoğrafı Yüz Kez Kaydettim, Mac&#39;im Mor Kareler Ekledi](https://mustafaerbay.com.tr/blog/life/ayni-fotografi-yuz-kez-kaydettim-macim-mor-kareler-ekledi/)** <sub>— Dec 26, 2026</sub>
-- **[Otomatik İzin Yanıtı, Ekip Adresine Yazan Müşteriye Gitmiyor](https://mustafaerbay.com.tr/blog/career/otomatik-izin-yaniti-ekip-adresine-yazan-musteriye-gitmiyor/)** <sub>— Dec 26, 2026</sub>
-- **[Üç Yıldır Tutan Hafta Numaram 28 Aralık&#39;ta ISO&#39;dan Ayrılıyor](https://mustafaerbay.com.tr/blog/life/uc-yildir-tutan-hafta-numaram-28-aralikta-isodan-ayriliyor/)** <sub>— Dec 25, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Aynı Fotoğrafı Yüz Kez Kaydettim, Mac&#39;im Mor Kareler Ekledi](https://mustafaerbay.com.tr/blog/life/ayni-fotografi-yuz-kez-kaydettim-macim-mor-kareler-ekledi/)** <sub>— Dec 26, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
