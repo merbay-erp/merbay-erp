@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Özgeçmişinizi Göndermeden Önce Bir Kez Düz Metin Olarak Okuyun](https://mustafaerbay.com.tr/blog/career/ozgecmisinizi-gondermeden-once-bir-kez-duz-metin-olarak-okuyun/)** <sub>— Dec 28, 2026</sub>
+- **[Redis Betiğim, Dokunmadığım Sipariş Numarasını Değiştirdi](https://mustafaerbay.com.tr/blog/technology/redis-betigim-dokunmadigim-siparis-numarasini-degistirdi/)** <sub>— Dec 28, 2026</sub>
+- **[git bundle --all Yedeğinde Stash&#39;lerinizin Yalnız Sonuncusu Var](https://mustafaerbay.com.tr/blog/tutorials/git-bundle-all-yedeginde-stashlerinizin-yalniz-sonuncusu-var/)** <sub>— Dec 28, 2026</sub>
 - **[Chrome, 3.000 Satırlık Gzip Arşivimin 389 Satırını Gösterdi](https://mustafaerbay.com.tr/blog/technology/chrome-3000-satirlik-gzip-arsivimin-389-satirini-gosterdi/)** <sub>— Dec 27, 2026</sub>
-- **[Proje Başına Altı Klasör İstedim, xargs Beşini Doğru Yere Açtı](https://mustafaerbay.com.tr/blog/tutorials/proje-basina-alti-klasor-istedim-xargs-besini-dogru-yere-acti/)** <sub>— Dec 27, 2026</sub>
-- **[Ayın 31&#39;ine Kurulan Hatırlatma Bazı Takvimlerde Şubatı Atlıyor](https://mustafaerbay.com.tr/blog/life/ayin-31ine-kurulan-hatirlatma-bazi-takvimlerde-subati-atliyor/)** <sub>— Dec 27, 2026</sub>
-- **[Yarım İnen Dosyama Sunucu 304 Dedi, curl 0 ile Çıktı](https://mustafaerbay.com.tr/blog/tutorials/yarim-inen-dosyama-sunucu-304-dedi-curl-0-ile-cikti/)** <sub>— Dec 26, 2026</sub>
-- **[Aynı Fotoğrafı Yüz Kez Kaydettim, Mac&#39;im Mor Kareler Ekledi](https://mustafaerbay.com.tr/blog/life/ayni-fotografi-yuz-kez-kaydettim-macim-mor-kareler-ekledi/)** <sub>— Dec 26, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Proje Başına Altı Klasör İstedim, xargs Beşini Doğru Yere Açtı](https://mustafaerbay.com.tr/blog/tutorials/proje-basina-alti-klasor-istedim-xargs-besini-dogru-yere-acti/)** <sub>— Dec 27, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
