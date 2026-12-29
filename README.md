@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[IBAN&#39;ı Yanlış Yazarsanız İki Kontrol Hanesi Neyi Yakalar?](https://mustafaerbay.com.tr/blog/life/ibani-yanlis-yazarsaniz-iki-kontrol-hanesi-neyi-yakalar/)** <sub>— Dec 29, 2026</sub>
+- **[Dürüst Süre Tahminlerinin Toplamı Neden Kısa Kalır?](https://mustafaerbay.com.tr/blog/career/durust-sure-tahminlerinin-toplami-neden-kisa-kalir/)** <sub>— Dec 29, 2026</sub>
+- **[SQLite&#39;ta Silinen Kaydın Numarası Migrasyondan Sonra Geri Gelebilir](https://mustafaerbay.com.tr/blog/technology/sqliteta-silinen-kaydin-numarasi-migrasyondan-sonra-geri-gelebilir/)** <sub>— Dec 29, 2026</sub>
 - **[Özgeçmişinizi Göndermeden Önce Bir Kez Düz Metin Olarak Okuyun](https://mustafaerbay.com.tr/blog/career/ozgecmisinizi-gondermeden-once-bir-kez-duz-metin-olarak-okuyun/)** <sub>— Dec 28, 2026</sub>
-- **[Redis Betiğim, Dokunmadığım Sipariş Numarasını Değiştirdi](https://mustafaerbay.com.tr/blog/technology/redis-betigim-dokunmadigim-siparis-numarasini-degistirdi/)** <sub>— Dec 28, 2026</sub>
-- **[git bundle --all Yedeğinde Stash&#39;lerinizin Yalnız Sonuncusu Var](https://mustafaerbay.com.tr/blog/tutorials/git-bundle-all-yedeginde-stashlerinizin-yalniz-sonuncusu-var/)** <sub>— Dec 28, 2026</sub>
-- **[Chrome, 3.000 Satırlık Gzip Arşivimin 389 Satırını Gösterdi](https://mustafaerbay.com.tr/blog/technology/chrome-3000-satirlik-gzip-arsivimin-389-satirini-gosterdi/)** <sub>— Dec 27, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Redis Betiğim, Dokunmadığım Sipariş Numarasını Değiştirdi](https://mustafaerbay.com.tr/blog/technology/redis-betigim-dokunmadigim-siparis-numarasini-degistirdi/)** <sub>— Dec 28, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
