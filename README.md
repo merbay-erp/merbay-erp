@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Büyük JSON&#39;u jq --stream ile Okurken İlk Kaydın id&#39;si Kayboldu](https://mustafaerbay.com.tr/blog/tutorials/buyuk-jsonu-jq-stream-ile-okurken-ilk-kaydin-idsi-kayboldu/)** <sub>— Dec 30, 2026</sub>
+- **[Fotoğraftan Konumu Silmek Fotoğrafı Yan Çevirebiliyor](https://mustafaerbay.com.tr/blog/life/fotograftan-konumu-silmek-fotografi-yan-cevirebiliyor/)** <sub>— Dec 30, 2026</sub>
 - **[IBAN&#39;ı Yanlış Yazarsanız İki Kontrol Hanesi Neyi Yakalar?](https://mustafaerbay.com.tr/blog/life/ibani-yanlis-yazarsaniz-iki-kontrol-hanesi-neyi-yakalar/)** <sub>— Dec 29, 2026</sub>
 - **[Dürüst Süre Tahminlerinin Toplamı Neden Kısa Kalır?](https://mustafaerbay.com.tr/blog/career/durust-sure-tahminlerinin-toplami-neden-kisa-kalir/)** <sub>— Dec 29, 2026</sub>
-- **[SQLite&#39;ta Silinen Kaydın Numarası Migrasyondan Sonra Geri Gelebilir](https://mustafaerbay.com.tr/blog/technology/sqliteta-silinen-kaydin-numarasi-migrasyondan-sonra-geri-gelebilir/)** <sub>— Dec 29, 2026</sub>
-- **[Özgeçmişinizi Göndermeden Önce Bir Kez Düz Metin Olarak Okuyun](https://mustafaerbay.com.tr/blog/career/ozgecmisinizi-gondermeden-once-bir-kez-duz-metin-olarak-okuyun/)** <sub>— Dec 28, 2026</sub>
-- **[Redis Betiğim, Dokunmadığım Sipariş Numarasını Değiştirdi](https://mustafaerbay.com.tr/blog/technology/redis-betigim-dokunmadigim-siparis-numarasini-degistirdi/)** <sub>— Dec 28, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[SQLite&#39;ta Silinen Kaydın Numarası Migrasyondan Sonra Geri Gelebilir](https://mustafaerbay.com.tr/blog/technology/sqliteta-silinen-kaydin-numarasi-migrasyondan-sonra-geri-gelebilir/)** <sub>— Dec 29, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
