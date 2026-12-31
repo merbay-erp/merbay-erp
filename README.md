@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[UNIQUE&lpar;email, deleted_at&rpar; Yalnız Silinmiş Kayıtları Koruyor](https://mustafaerbay.com.tr/blog/technology/unique-email-deleted-at-yalniz-silinmis-kayitlari-koruyor/)** <sub>— Dec 31, 2026</sub>
+- **[Arka Plandaki git fetch, --force-with-lease Korumasını Boşa Çıkarır](https://mustafaerbay.com.tr/blog/tutorials/arka-plandaki-git-fetch-force-with-lease-korumasini-bosa-cikarir/)** <sub>— Dec 31, 2026</sub>
+- **[QR Koduna Logo Koyarken Kenarın Üçte Birini Aşmayın](https://mustafaerbay.com.tr/blog/life/qr-koduna-logo-koyarken-kenarin-ucte-birini-asmayin/)** <sub>— Dec 31, 2026</sub>
 - **[Büyük JSON&#39;u jq --stream ile Okurken İlk Kaydın id&#39;si Kayboldu](https://mustafaerbay.com.tr/blog/tutorials/buyuk-jsonu-jq-stream-ile-okurken-ilk-kaydin-idsi-kayboldu/)** <sub>— Dec 30, 2026</sub>
-- **[Fotoğraftan Konumu Silmek Fotoğrafı Yan Çevirebiliyor](https://mustafaerbay.com.tr/blog/life/fotograftan-konumu-silmek-fotografi-yan-cevirebiliyor/)** <sub>— Dec 30, 2026</sub>
-- **[New York ile Londra Toplantılarınız 2027&#39;de Üç Kez Çakışabilir](https://mustafaerbay.com.tr/blog/career/new-york-ile-londra-toplantilariniz-2027de-uc-kez-cakisabilir/)** <sub>— Dec 30, 2026</sub>
-- **[IBAN&#39;ı Yanlış Yazarsanız İki Kontrol Hanesi Neyi Yakalar?](https://mustafaerbay.com.tr/blog/life/ibani-yanlis-yazarsaniz-iki-kontrol-hanesi-neyi-yakalar/)** <sub>— Dec 29, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Fotoğraftan Konumu Silmek Fotoğrafı Yan Çevirebiliyor](https://mustafaerbay.com.tr/blog/life/fotograftan-konumu-silmek-fotografi-yan-cevirebiliyor/)** <sub>— Dec 30, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
