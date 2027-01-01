@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Anonim Ekip Anketinde İki Ortalama Bir Kişinin Puanını Ele Verebilir](https://mustafaerbay.com.tr/blog/career/anonim-ekip-anketinde-iki-ortalama-bir-kisinin-puanini-ele-verebilir/)** <sub>— Jan 1, 2027</sub>
+- **[Alt Alan Adınız, Ana Sitenizin Oturum Çerezini Gölgeleyebilir](https://mustafaerbay.com.tr/blog/technology/alt-alan-adiniz-ana-sitenizin-oturum-cerezini-golgeleyebilir/)** <sub>— Jan 1, 2027</sub>
 - **[UNIQUE&lpar;email, deleted_at&rpar; Yalnız Silinmiş Kayıtları Koruyor](https://mustafaerbay.com.tr/blog/technology/unique-email-deleted-at-yalniz-silinmis-kayitlari-koruyor/)** <sub>— Dec 31, 2026</sub>
 - **[Arka Plandaki git fetch, --force-with-lease Korumasını Boşa Çıkarır](https://mustafaerbay.com.tr/blog/tutorials/arka-plandaki-git-fetch-force-with-lease-korumasini-bosa-cikarir/)** <sub>— Dec 31, 2026</sub>
-- **[QR Koduna Logo Koyarken Kenarın Üçte Birini Aşmayın](https://mustafaerbay.com.tr/blog/life/qr-koduna-logo-koyarken-kenarin-ucte-birini-asmayin/)** <sub>— Dec 31, 2026</sub>
-- **[Büyük JSON&#39;u jq --stream ile Okurken İlk Kaydın id&#39;si Kayboldu](https://mustafaerbay.com.tr/blog/tutorials/buyuk-jsonu-jq-stream-ile-okurken-ilk-kaydin-idsi-kayboldu/)** <sub>— Dec 30, 2026</sub>
-- **[Fotoğraftan Konumu Silmek Fotoğrafı Yan Çevirebiliyor](https://mustafaerbay.com.tr/blog/life/fotograftan-konumu-silmek-fotografi-yan-cevirebiliyor/)** <sub>— Dec 30, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[QR Koduna Logo Koyarken Kenarın Üçte Birini Aşmayın](https://mustafaerbay.com.tr/blog/life/qr-koduna-logo-koyarken-kenarin-ucte-birini-asmayin/)** <sub>— Dec 31, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
