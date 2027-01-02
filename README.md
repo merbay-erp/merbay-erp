@@ -103,10 +103,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - **[Parolalı ZIP Dosyası, İçindekilerin Adını Gizlemiyor](https://mustafaerbay.com.tr/blog/life/parolali-zip-dosyasi-icindekilerin-adini-gizlemiyor/)** <sub>— Jan 2, 2027</sub>
+- **[Mülakattan Çekilen Aday, Kalan İki Adayın Sırasını Nasıl Değiştirir?](https://mustafaerbay.com.tr/blog/career/mulakattan-cekilen-aday-kalan-iki-adayin-sirasini-nasil-degistirir/)** <sub>— Jan 2, 2027</sub>
+- **[MySQL, şahin ile sahin&#39;i Aynı Kullanıcı Adı Sayıyor](https://mustafaerbay.com.tr/blog/technology/mysql-sahin-ile-sahini-ayni-kullanici-adi-sayiyor/)** <sub>— Jan 2, 2027</sub>
 - **[Anonim Ekip Anketinde İki Ortalama Bir Kişinin Puanını Ele Verebilir](https://mustafaerbay.com.tr/blog/career/anonim-ekip-anketinde-iki-ortalama-bir-kisinin-puanini-ele-verebilir/)** <sub>— Jan 1, 2027</sub>
-- **[Alt Alan Adınız, Ana Sitenizin Oturum Çerezini Gölgeleyebilir](https://mustafaerbay.com.tr/blog/technology/alt-alan-adiniz-ana-sitenizin-oturum-cerezini-golgeleyebilir/)** <sub>— Jan 1, 2027</sub>
-- **[Crontab&#39;daki % İşareti Yedek Komutunuzu Yarıda Keser](https://mustafaerbay.com.tr/blog/tutorials/crontabdaki-yuzde-isareti-yedek-komutunuzu-yarida-keser/)** <sub>— Jan 1, 2027</sub>
-- **[UNIQUE&lpar;email, deleted_at&rpar; Yalnız Silinmiş Kayıtları Koruyor](https://mustafaerbay.com.tr/blog/technology/unique-email-deleted-at-yalniz-silinmis-kayitlari-koruyor/)** <sub>— Dec 31, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Alt Alan Adınız, Ana Sitenizin Oturum Çerezini Gölgeleyebilir](https://mustafaerbay.com.tr/blog/technology/alt-alan-adiniz-ana-sitenizin-oturum-cerezini-golgeleyebilir/)** <sub>— Jan 1, 2027</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
