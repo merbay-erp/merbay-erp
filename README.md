@@ -102,11 +102,11 @@
 ## Latest field notes
 
 <!-- BLOG-POST-LIST:START -->
+- **[Parolalı ZIP Dosyası, İçindekilerin Adını Gizlemiyor](https://mustafaerbay.com.tr/blog/life/parolali-zip-dosyasi-icindekilerin-adini-gizlemiyor/)** <sub>— Jan 2, 2027</sub>
 - **[Anonim Ekip Anketinde İki Ortalama Bir Kişinin Puanını Ele Verebilir](https://mustafaerbay.com.tr/blog/career/anonim-ekip-anketinde-iki-ortalama-bir-kisinin-puanini-ele-verebilir/)** <sub>— Jan 1, 2027</sub>
 - **[Alt Alan Adınız, Ana Sitenizin Oturum Çerezini Gölgeleyebilir](https://mustafaerbay.com.tr/blog/technology/alt-alan-adiniz-ana-sitenizin-oturum-cerezini-golgeleyebilir/)** <sub>— Jan 1, 2027</sub>
 - **[Crontab&#39;daki % İşareti Yedek Komutunuzu Yarıda Keser](https://mustafaerbay.com.tr/blog/tutorials/crontabdaki-yuzde-isareti-yedek-komutunuzu-yarida-keser/)** <sub>— Jan 1, 2027</sub>
-- **[UNIQUE&lpar;email, deleted_at&rpar; Yalnız Silinmiş Kayıtları Koruyor](https://mustafaerbay.com.tr/blog/technology/unique-email-deleted-at-yalniz-silinmis-kayitlari-koruyor/)** <sub>— Dec 31, 2026</sub>
-- **[Arka Plandaki git fetch, --force-with-lease Korumasını Boşa Çıkarır](https://mustafaerbay.com.tr/blog/tutorials/arka-plandaki-git-fetch-force-with-lease-korumasini-bosa-cikarir/)** <sub>— Dec 31, 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[UNIQUE&lpar;email, deleted_at&rpar; Yalnız Silinmiş Kayıtları Koruyor](https://mustafaerbay.com.tr/blog/technology/unique-email-deleted-at-yalniz-silinmis-kayitlari-koruyor/)** <sub>— Dec 31, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="center">
 
